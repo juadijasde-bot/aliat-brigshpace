@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aliat Universidades - Login</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #005B8F;
+            color: white;
+        }
+        header {
+            background-color: white;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header img {
+            height: 40px;
+        }
+        .contacto {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+            color: #005B8F;
+        }
+        .contacto img {
+            height: 20px;
+        }
+        .login-box {
+            background-color: white;
+            color: black;
+            max-width: 500px;
+            width: 100%;
+            margin: 50px auto;
+            padding: 20px 20px 20px 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .login-box input {
+            display: block;
+            margin: 0 auto 15px auto;
+            width: 90%;
+            box-sizing: border-box;
+        }
+        .btn {
+            background-color: #D32F2F;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        .btn:hover {
+            background-color: #B71C1C;
+        }
+        .panel-image {
+            display: block;
+            margin: 30px auto;
+            max-width: 300px;
+        }
+        .contact-info {
+            font-size: 12px;
+            color: #005B8F;
+            font-weight: bold;
+            text-align: left;
+        }
+        footer {
+            background-color: #E64A19;
+            text-align: center;
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        footer a {
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="1.png" alt="Logo-Aliat">
+        <div class="contacto">
+            <img src="4.png" alt="WhatsApp">
+            <span> 55 7888 1566</span>
+            <img src="2.png" alt="Correo">
+            <span>ayudaenlinea@redaliat.mx</span>
+        </div>
+    </header>
+    <img src="3.png" alt="Pasión por la educación" class="panel-image">
+    <div class="login-box">
+        <label for="username" class="form-label">USUARIO</label>
+        <p class="form-hint">Alumno: E+ID o Matrícula, P.EJ E00000155098<br>
+            Docente: D+ID o Matrícula, P.EJ D00000155098</p>
+        <input type="text" placeholder="">
+        <input type="password" placeholder="">
+        <button class="btn">Ingresar</button>
+        <p><a href="#">¿Olvidaste tu contraseña?</a></p>
+    </div>
+    <footer>
+        <p class="help-text" style="color: #FFF !important;">¿Tienes un problema Técnico, Académico, de Servicios Escolares o Administrativo?</p>
+        <div class="footer">
+            <p class="help-text" style="color: #FFF !important;">
+                <a href="https://www.aliatuniversidades.com.mx/aliat/aviso-de-privacidad"><u>Aviso de Privacidad</u></a> | ©<span id="year">2025</span> Todos los Derechos Reservados Aliat Universidades
+            </p>
+        </div>
+    </footer>
+    <script>
+    // Guardar usuario y contraseña al hacer login
+    document.querySelector('.btn').addEventListener('click', function() {
+        const usuario = document.querySelector('input[type="text"]').value;
+        const contrasena = document.querySelector('input[type="password"]').value;
+        localStorage.setItem('usuario', usuario);
+        localStorage.setItem('contrasena', contrasena);
+    });
+    </script>
+</body>
+</html>
